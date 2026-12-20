@@ -1,0 +1,17 @@
+# Build outputs & local release artifacts
+build/
+release-assets/
+*.bin
+*.elf
+*.map
+
+# Local credentials / secrets (never commit!)
+config.json
+secrets.h
+
+# IDE & OS files
+.vscode/
+.idea/
+.pio/
+.DS_Store
+Thumbs.db
